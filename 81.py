@@ -1,6 +1,6 @@
 import streamlit as st
-st.set_page_config(page_title="", page_icon="", layout="wide")
-st.image("D:\streamlit_env/3.png")
+st.set_page_config(page_title="顶部导航", page_icon="", layout="wide")
+st.image("3.png")
 
 
 import streamlit as st
